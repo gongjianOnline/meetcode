@@ -1,0 +1,228 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+/* 颜色变量定义 */
+.container.data-v-1cf27b2a {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #FFF5F3 0%, #FFE8E6 100%);
+  overflow: hidden;
+}
+
+/* 背景装饰 */
+.bg-decoration.data-v-1cf27b2a {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.6;
+  pointer-events: none;
+}
+.bg-circle-1.data-v-1cf27b2a {
+  width: 300rpx;
+  height: 300rpx;
+  background: radial-gradient(circle, rgba(232, 108, 112, 0.15) 0%, transparent 70%);
+  top: -100rpx;
+  right: -50rpx;
+  animation: float-1cf27b2a 6s ease-in-out infinite;
+}
+.bg-circle-2.data-v-1cf27b2a {
+  width: 200rpx;
+  height: 200rpx;
+  background: radial-gradient(circle, rgba(142, 195, 206, 0.15) 0%, transparent 70%);
+  top: 300rpx;
+  left: -80rpx;
+  animation: float-1cf27b2a 8s ease-in-out infinite reverse;
+}
+.bg-circle-3.data-v-1cf27b2a {
+  width: 250rpx;
+  height: 250rpx;
+  background: radial-gradient(circle, rgba(232, 108, 112, 0.1) 0%, transparent 70%);
+  bottom: 200rpx;
+  right: -60rpx;
+  animation: float-1cf27b2a 7s ease-in-out infinite;
+}
+@keyframes float-1cf27b2a {
+0%, 100% {
+    transform: translateY(0) scale(1);
+}
+50% {
+    transform: translateY(-20rpx) scale(1.05);
+}
+}
+/* 主内容区 */
+.main-content.data-v-1cf27b2a {
+  position: relative;
+  z-index: 1;
+  padding: 60rpx 40rpx;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 头部区 */
+.header-section.data-v-1cf27b2a {
+  text-align: center;
+  margin-bottom: 60rpx;
+}
+.icon-wrapper.data-v-1cf27b2a {
+  width: 160rpx;
+  height: 160rpx;
+  margin: 0 auto 30rpx;
+  background: linear-gradient(135deg, #E86C70 0%, #D45A5E 100%);
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 20rpx 60rpx -20rpx rgba(232, 108, 112, 0.5);
+  animation: iconBounce-1cf27b2a 2s ease-in-out infinite;
+}
+.icon-emoji.data-v-1cf27b2a {
+  font-size: 80rpx;
+  filter: drop-shadow(0 4rpx 8rpx rgba(0, 0, 0, 0.1));
+}
+@keyframes iconBounce-1cf27b2a {
+0%, 100% {
+    transform: scale(1) rotate(0deg);
+}
+50% {
+    transform: scale(1.1) rotate(5deg);
+}
+}
+.main-title.data-v-1cf27b2a {
+  display: block;
+  font-size: 56rpx;
+  font-weight: bold;
+  color: #2D3436;
+  margin-bottom: 16rpx;
+  letter-spacing: 2rpx;
+}
+.subtitle.data-v-1cf27b2a {
+  display: block;
+  font-size: 26rpx;
+  color: #636E72;
+  line-height: 1.6;
+}
+
+/* 功能卡片 */
+.card-container.data-v-1cf27b2a {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20rpx;
+  margin-bottom: 50rpx;
+}
+.feature-card.data-v-1cf27b2a {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 32rpx 24rpx;
+  text-align: center;
+  box-shadow: 0 8rpx 30rpx -10rpx rgba(0, 0, 0, 0.08);
+  border: 2rpx solid rgba(232, 108, 112, 0.1);
+  transition: all 0.3s ease;
+  animation: cardFadeIn-1cf27b2a 0.6s ease backwards;
+}
+.feature-card.data-v-1cf27b2a:active {
+  transform: scale(0.98);
+  background: linear-gradient(135deg, #FFFFFF 0%, #FFF8F8 100%);
+}
+.card-icon.data-v-1cf27b2a {
+  font-size: 56rpx;
+  margin-bottom: 16rpx;
+  display: block;
+}
+.card-title.data-v-1cf27b2a {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2D3436;
+  margin-bottom: 8rpx;
+}
+.card-desc.data-v-1cf27b2a {
+  display: block;
+  font-size: 22rpx;
+  color: #636E72;
+}
+@keyframes cardFadeIn-1cf27b2a {
+from {
+    opacity: 0;
+    transform: translateY(20rpx);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+/* 按钮区 */
+.button-section.data-v-1cf27b2a {
+  margin-top: auto;
+  text-align: center;
+}
+.btn-main.data-v-1cf27b2a {
+  position: relative;
+  background: linear-gradient(135deg, #E86C70 0%, #D45A5E 100%);
+  border-radius: 60rpx;
+  padding: 28rpx 60rpx;
+  display: inline-flex;
+  align-items: center;
+  gap: 12rpx;
+  box-shadow: 0 12rpx 40rpx -10rpx rgba(232, 108, 112, 0.5);
+  transition: all 0.3s ease;
+}
+.btn-main.data-v-1cf27b2a:active {
+  transform: scale(0.95);
+  box-shadow: 0 8rpx 30rpx -10rpx rgba(232, 108, 112, 0.5);
+}
+.btn-main.btn-animate.data-v-1cf27b2a {
+  animation: btnPulse-1cf27b2a 0.3s ease;
+}
+@keyframes btnPulse-1cf27b2a {
+0% {
+    transform: scale(1);
+}
+50% {
+    transform: scale(0.95);
+}
+100% {
+    transform: scale(1);
+}
+}
+.btn-text.data-v-1cf27b2a {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.btn-arrow.data-v-1cf27b2a {
+  font-size: 28rpx;
+  color: #FFFFFF;
+  transition: transform 0.3s ease;
+}
+.btn-main:active .btn-arrow.data-v-1cf27b2a {
+  transform: translateX(6rpx);
+}
+.btn-hint.data-v-1cf27b2a {
+  display: block;
+  margin-top: 20rpx;
+  font-size: 22rpx;
+  color: #636E72;
+  opacity: 0.8;
+}

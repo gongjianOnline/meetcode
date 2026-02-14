@@ -1,0 +1,35 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "个人资料助手",
+				"navigationBarBackgroundColor": "#FFF5F3",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/form/form",
+			"style": {
+				"navigationBarTitleText": "填写资料",
+				"navigationBarBackgroundColor": "#FFF5F3",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/preview/preview",
+			"style": {
+				"navigationBarTitleText": "资料预览",
+				"navigationBarBackgroundColor": "#FFF5F3",
+				"navigationBarTextStyle": "black"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "个人资料助手",
+		"navigationBarBackgroundColor": "#FFF5F3",
+		"backgroundColor": "#FFF5F3"
+	},
+	"uniIdRouter": {}
+}

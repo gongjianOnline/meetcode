@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/form/form",
+    "pages/preview/preview"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "个人资料助手",
+    "navigationBarBackgroundColor": "#FFF5F3",
+    "backgroundColor": "#FFF5F3"
+  },
+  "permission": {
+    "scope.writePhotosAlbum": {
+      "desc": "用于保存生成的个人资料图片到相册"
+    }
+  },
+  "usingComponents": {}
+}
